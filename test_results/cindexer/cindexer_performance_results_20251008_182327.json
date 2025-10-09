@@ -1,0 +1,68 @@
+{
+  "test_metadata": {
+    "start_time": "2025-10-08T15:23:13.450530+00:00",
+    "test_type": "performance",
+    "iterations": 3,
+    "end_time": "2025-10-08T15:23:27.109584+00:00"
+  },
+  "results": [
+    {
+      "iteration": 1,
+      "test_name": "CIndexer_PerformanceTest",
+      "execution_time": 3.711062,
+      "memory_used": 0.0,
+      "symbols_processed": 0,
+      "success": true
+    },
+    {
+      "iteration": 1,
+      "test_name": "CIndexer_PerformanceTest",
+      "execution_time": 1.122598,
+      "memory_used": 0.0,
+      "symbols_processed": 0,
+      "success": false
+    },
+    {
+      "iteration": 2,
+      "test_name": "CIndexer_PerformanceTest",
+      "execution_time": 3.651028,
+      "memory_used": 0.0,
+      "symbols_processed": 0,
+      "success": true
+    },
+    {
+      "iteration": 2,
+      "test_name": "CIndexer_PerformanceTest",
+      "execution_time": 0.972702,
+      "memory_used": 0.0,
+      "symbols_processed": 0,
+      "success": false
+    },
+    {
+      "iteration": 3,
+      "test_name": "CIndexer_PerformanceTest",
+      "execution_time": 3.655388,
+      "memory_used": 0.0,
+      "symbols_processed": 0,
+      "success": true
+    },
+    {
+      "iteration": 3,
+      "test_name": "CIndexer_PerformanceTest",
+      "execution_time": 0.540626,
+      "memory_used": 0.0,
+      "symbols_processed": 0,
+      "success": false
+    }
+  ],
+  "statistics": {
+    "total_iterations": 6,
+    "successful_iterations": 3,
+    "avg_execution_time": 2.2755673333333335,
+    "min_execution_time": 0.540626,
+    "max_execution_time": 3.711062,
+    "avg_memory_usage": 0.0,
+    "success_rate": 50.0,
+    "execution_time_std_dev": 1.40790978914686
+  }
+}

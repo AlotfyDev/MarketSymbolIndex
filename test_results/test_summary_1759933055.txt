@@ -1,0 +1,19 @@
+MQL5 System Test Report
+==================================================
+
+Execution Time: 16.54s
+Tests Passed: 8/10
+Overall Score: 38.2/100
+
+Component Scores:
+  Memory Efficiency: 66.9/100
+  CPU Optimization: 60.6/100
+  Storage Optimization: 0.0/100
+  RAG Functionality: 0.0/100
+
+Recommendations:
+  1. Consider optimizing memory usage - current usage may impact large PDF processing
+  2. CPU optimization could be improved - consider reducing parallel workers or batch sizes
+  3. Ensure D: drive is available for optimal storage performance
+  4. RAG functionality could be enhanced - verify all required libraries are installed
+  5. Fix 2 failing tests to ensure system reliability

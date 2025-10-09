@@ -1,0 +1,1 @@
+We need to Add an object may be struct to encapsulate the Destiny of exporting : File and later we should consider DB and web Socket

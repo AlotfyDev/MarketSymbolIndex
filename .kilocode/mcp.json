@@ -6,10 +6,11 @@
         "-y",
         "@upstash/context7-mcp"
       ],
-      "env": {
-        "DEFAULT_MINIMUM_TOKENS": ""
-      },
-      "alwaysAllow": []
+      "env": {},
+      "alwaysAllow": [
+        "resolve-library-id",
+        "get-library-docs"
+      ]
     }
   }
 }

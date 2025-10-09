@@ -1,0 +1,95 @@
+CIndexer Automated Test Suite - Comprehensive Report
+======================================================================
+
+Report Generated: 2025-10-08T15:23:27.112585+00:00
+Total Tests Run: 8
+
+EXECUTIVE SUMMARY
+--------------------
+✅ Tests Passed: 4
+❌ Tests Failed: 4
+🔥 Tests Error: 0
+📊 Success Rate: 50.0%
+
+PERFORMANCE METRICS
+--------------------
+⏱️  Avg Execution Time: 2.29s
+📈 Symbols Processed: 0
+🏷️  Assets Indexed: 0
+📂 Categories Found: 0
+⚠️  Total Warnings: 0
+❌ Total Errors: 0
+
+TEST TYPE BREAKDOWN
+--------------------
+unit: 1/2 (50.0%)
+performance: 3/6 (50.0%)
+
+======================================================================
+DETAILED TEST RESULTS
+======================================================================
+
+✅ CIndexer_Tests (unit)
+   Status: PASSED
+   Execution Time: 4.09s
+   Symbols Processed: 0
+   Assets Indexed: 0
+   Errors: 0
+   Warnings: 0
+
+❌ CIndexer_Tests (unit)
+   Status: FAILED
+   Execution Time: 0.60s
+   Symbols Processed: 0
+   Assets Indexed: 0
+   Errors: 0
+   Warnings: 0
+
+✅ CIndexer_PerformanceTest (performance)
+   Status: PASSED
+   Execution Time: 3.71s
+   Symbols Processed: 0
+   Assets Indexed: 0
+   Errors: 0
+   Warnings: 0
+
+❌ CIndexer_PerformanceTest (performance)
+   Status: FAILED
+   Execution Time: 1.12s
+   Symbols Processed: 0
+   Assets Indexed: 0
+   Errors: 0
+   Warnings: 0
+
+✅ CIndexer_PerformanceTest (performance)
+   Status: PASSED
+   Execution Time: 3.65s
+   Symbols Processed: 0
+   Assets Indexed: 0
+   Errors: 0
+   Warnings: 0
+
+❌ CIndexer_PerformanceTest (performance)
+   Status: FAILED
+   Execution Time: 0.97s
+   Symbols Processed: 0
+   Assets Indexed: 0
+   Errors: 0
+   Warnings: 0
+
+✅ CIndexer_PerformanceTest (performance)
+   Status: PASSED
+   Execution Time: 3.66s
+   Symbols Processed: 0
+   Assets Indexed: 0
+   Errors: 0
+   Warnings: 0
+
+❌ CIndexer_PerformanceTest (performance)
+   Status: FAILED
+   Execution Time: 0.54s
+   Symbols Processed: 0
+   Assets Indexed: 0
+   Errors: 0
+   Warnings: 0
+

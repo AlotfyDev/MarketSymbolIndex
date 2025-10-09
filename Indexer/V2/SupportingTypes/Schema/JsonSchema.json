@@ -1,0 +1,274 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/supernova/mql5-indexer/financial-assets-schema-v2.json",
+  "title": "Financial Assets Index Schema V2.0",
+  "description": "Enhanced JSON Schema for Financial Assets Index exported from MQL5 V2.0",
+  "version": "2.0.0",
+  "type": "object",
+  "properties": {
+    "financial_assets": {
+      "type": "array",
+      "description": "Array of enhanced financial asset objects with rich data",
+      "items": {
+        "$ref": "#/definitions/EnhancedFinancialAsset"
+      },
+      "minItems": 0
+    },
+    "total_assets": {
+      "type": "integer",
+      "description": "Total number of assets in the index",
+      "minimum": 0
+    },
+    "export_date": {
+      "type": "string",
+      "description": "ISO 8601 formatted export timestamp",
+      "format": "date-time"
+    },
+    "$schema": {
+      "type": "string",
+      "description": "Self-referencing schema URL",
+      "pattern": "^https://.*schema.*\\.json$"
+    },
+    "version": {
+      "type": "string",
+      "description": "Export version",
+      "enum": ["2.0.0"]
+    },
+    "platform": {
+      "type": "string",
+      "description": "Exporting platform",
+      "enum": ["MT5"]
+    },
+    "exporter": {
+      "type": "string",
+      "description": "Export system identifier",
+      "default": "Unified CIndexer V2.0"
+    },
+    "statistics": {
+      "$ref": "#/definitions/EnhancedAssetTypeStatistics"
+    },
+    "enum_definitions": {
+      "type": "object",
+      "description": "Dynamic enum definitions for market symbols",
+      "patternProperties": {
+        "^SYMBOL_|^SYM_": {
+          "type": "integer",
+          "description": "Enum value for symbol",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Enhanced metadata about the export",
+      "properties": {
+        "version": {
+          "type": "string",
+          "description": "Schema version"
+        },
+        "unified_indexer": {
+          "type": "boolean",
+          "description": "Indicates unified indexer V2.x"
+        },
+        "total_categories": {
+          "type": "integer",
+          "description": "Total number of asset categories",
+          "enum": [8]
+        },
+        "last_update": {
+          "type": "string",
+          "description": "ISO 8601 formatted last update timestamp",
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "required": ["financial_assets", "total_assets", "export_date", "statistics", "version", "platform"],
+  "definitions": {
+    "EnhancedFinancialAsset": {
+      "type": "object",
+      "description": "Represents an enhanced financial asset with 20+ data fields",
+      "properties": {
+        "serial_number": {
+          "type": "integer",
+          "description": "Unique serial number for the asset",
+          "minimum": 1
+        },
+        "asset_name": {
+          "type": "string",
+          "description": "Original asset symbol name (e.g., EURUSD, AAPL, BTCUSD)",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "^[A-Z0-9_.]+$"
+        },
+        "normalized_name": {
+          "type": "string",
+          "description": "Enhanced normalized name for enum generation (e.g., SYM_EURUSD)",
+          "minLength": 6,
+          "maxLength": 64,
+          "pattern": "^S(YMBOL|Y)_[A-Z0-9_]+$"
+        },
+        "description": {
+          "type": "string",
+          "description": "Enhanced symbol description from market info"
+        },
+        "enum_symbol": {
+          "type": "integer",
+          "description": "Numeric enum value for the symbol",
+          "minimum": 0
+        },
+        "asset_type": {
+          "type": "integer",
+          "description": "Enhanced asset type classification (0-7)",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "asset_type_name": {
+          "type": "string",
+          "description": "Human-readable asset type name (8 categories in V2)",
+          "enum": [
+            "FOREX",
+            "STOCK",
+            "INDEX",
+            "COMMODITY",
+            "CRYPTO",
+            "ETF",
+            "FUTURES",
+            "UNKNOWN"
+          ]
+        },
+        "base_currency": {
+          "type": "string",
+          "description": "Base currency identification",
+          "minLength": 3,
+          "maxLength": 3
+        },
+        "quote_currency": {
+          "type": "string",
+          "description": "Quote currency identification",
+          "minLength": 3,
+          "maxLength": 32
+        },
+        "is_tradable": {
+          "type": "boolean",
+          "description": "Trading availability status"
+        },
+        "is_visible": {
+          "type": "boolean",
+          "description": "Market Watch visibility"
+        },
+        "trading_details": {
+          "$ref": "#/definitions/TradingSpecifications"
+        },
+        "created_time": {
+          "type": "string",
+          "description": "ISO 8601 when asset was first discovered",
+          "format": "date-time"
+        },
+        "updated_time": {
+          "type": "string",
+          "description": "ISO 8601 last update timestamp",
+          "format": "date-time"
+        }
+      },
+      "required": ["serial_number", "asset_name", "normalized_name", "asset_type", "asset_type_name", "base_currency", "quote_currency", "is_tradable", "is_visible", "created_time", "updated_time"]
+    },
+    "TradingSpecifications": {
+      "type": "object",
+      "description": "Comprehensive trading specifications (V2.0 enhancement)",
+      "properties": {
+        "point": {
+          "type": "number",
+          "description": "Minimum price change (point value)"
+        },
+        "tick_size": {
+          "type": "number",
+          "description": "Minimum volume change (tick size)"
+        },
+        "tick_value": {
+          "type": "number",
+          "description": "Value of one tick in account currency"
+        },
+        "digits": {
+          "type": "integer",
+          "description": "Number of decimal places",
+          "minimum": 0,
+          "maximum": 8
+        },
+        "contract_size": {
+          "type": "number",
+          "description": "Size of one contract/lot"
+        },
+        "min_lot": {
+          "type": "number",
+          "description": "Minimum lot size",
+          "minimum": 0
+        },
+        "max_lot": {
+          "type": "number",
+          "description": "Maximum lot size",
+          "maximum": 1000000
+        },
+        "lot_step": {
+          "type": "number",
+          "description": "Lot size increment step",
+          "minimum": 0
+        },
+        "margin_rate": {
+          "type": "number",
+          "description": "Margin requirement rate"
+        }
+      },
+      "required": ["point", "tick_size", "tick_value", "digits", "contract_size", "min_lot", "max_lot", "lot_step", "margin_rate"]
+    },
+    "EnhancedAssetTypeStatistics": {
+      "type": "object",
+      "description": "Comprehensive statistics by enhanced asset types (8 categories)",
+      "properties": {
+        "forex_pairs": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ASSET_TYPE_FOREX count"
+        },
+        "stocks": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ASSET_TYPE_STOCK count"
+        },
+        "indices": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ASSET_TYPE_INDEX count"
+        },
+        "commodities": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ASSET_TYPE_COMMODITY count"
+        },
+        "cryptocurrencies": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ASSET_TYPE_CRYPTO count"
+        },
+        "etfs": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ASSET_TYPE_ETF count (V2.0 addition)"
+        },
+        "futures": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ASSET_TYPE_FUTURES count (V2.0 addition)"
+        },
+        "unknown": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ASSET_TYPE_UNKNOWN count"
+        }
+      },
+      "required": ["forex_pairs", "stocks", "indices", "commodities", "cryptocurrencies", "etfs", "futures", "unknown"]
+    }
+  },
+  "additionalProperties": false
+}

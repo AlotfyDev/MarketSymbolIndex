@@ -1,0 +1,114 @@
+{
+  "report_metadata": {
+    "generated_at": "2025-10-08T15:23:27.112585+00:00",
+    "report_type": "cindexer_comprehensive",
+    "total_tests_run": 8
+  },
+  "summary": {
+    "total_tests": 8,
+    "passed_tests": 4,
+    "failed_tests": 4,
+    "error_tests": 0,
+    "success_rate": 50.0,
+    "total_symbols_processed": 0,
+    "total_assets_indexed": 0,
+    "total_categories_found": 0,
+    "total_errors": 0,
+    "total_warnings": 0,
+    "average_execution_time": 2.292618625,
+    "test_types_run": [
+      "performance",
+      "unit"
+    ]
+  },
+  "detailed_results": [
+    {
+      "test_name": "CIndexer_Tests",
+      "test_type": "unit",
+      "status": "passed",
+      "execution_time": 4.086576,
+      "symbols_processed": 0,
+      "assets_indexed": 0,
+      "errors_count": 0,
+      "warnings_count": 0,
+      "output_files": []
+    },
+    {
+      "test_name": "CIndexer_Tests",
+      "test_type": "unit",
+      "status": "failed",
+      "execution_time": 0.600969,
+      "symbols_processed": 0,
+      "assets_indexed": 0,
+      "errors_count": 0,
+      "warnings_count": 0,
+      "output_files": []
+    },
+    {
+      "test_name": "CIndexer_PerformanceTest",
+      "test_type": "performance",
+      "status": "passed",
+      "execution_time": 3.711062,
+      "symbols_processed": 0,
+      "assets_indexed": 0,
+      "errors_count": 0,
+      "warnings_count": 0,
+      "output_files": []
+    },
+    {
+      "test_name": "CIndexer_PerformanceTest",
+      "test_type": "performance",
+      "status": "failed",
+      "execution_time": 1.122598,
+      "symbols_processed": 0,
+      "assets_indexed": 0,
+      "errors_count": 0,
+      "warnings_count": 0,
+      "output_files": []
+    },
+    {
+      "test_name": "CIndexer_PerformanceTest",
+      "test_type": "performance",
+      "status": "passed",
+      "execution_time": 3.651028,
+      "symbols_processed": 0,
+      "assets_indexed": 0,
+      "errors_count": 0,
+      "warnings_count": 0,
+      "output_files": []
+    },
+    {
+      "test_name": "CIndexer_PerformanceTest",
+      "test_type": "performance",
+      "status": "failed",
+      "execution_time": 0.972702,
+      "symbols_processed": 0,
+      "assets_indexed": 0,
+      "errors_count": 0,
+      "warnings_count": 0,
+      "output_files": []
+    },
+    {
+      "test_name": "CIndexer_PerformanceTest",
+      "test_type": "performance",
+      "status": "passed",
+      "execution_time": 3.655388,
+      "symbols_processed": 0,
+      "assets_indexed": 0,
+      "errors_count": 0,
+      "warnings_count": 0,
+      "output_files": []
+    },
+    {
+      "test_name": "CIndexer_PerformanceTest",
+      "test_type": "performance",
+      "status": "failed",
+      "execution_time": 0.540626,
+      "symbols_processed": 0,
+      "assets_indexed": 0,
+      "errors_count": 0,
+      "warnings_count": 0,
+      "output_files": []
+    }
+  ]
+}

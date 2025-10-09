@@ -1,0 +1,420 @@
+Page 1
+==================================================
+
+
+MQL5 Functions Example:
+
+double CalculateMovingAverage(double prices[], int period) {
+    double sum = 0;
+    for(int i = 0; i < period && i < ArraySize(prices); i++) {
+        sum += prices[i];
+    }
+    return sum / period;
+}
+
+int OnInit() {
+    Print("Expert Advisor initialized");
+    return(INIT_SUCCEEDED);
+}
+
+void OnTick() {
+    // Trading logic here
+    double ma = CalculateMovingAverage(prices, 14);
+}
+
+==================================================
+
+Page 2
+==================================================
+
+
+MQL5 Class Example:
+
+class CTradingStrategy {
+private:
+    double lotSize;
+    int magicNumber;
+public:
+    CTradingStrategy(double lots, int magic) {
+        lotSize = lots;
+        magicNumber = magic;
+    }
+
+    bool ExecuteTrade(string symbol, int type) {
+        // Trading execution logic
+        return true;
+    }
+};
+
+==================================================
+
+Page 3
+==================================================
+
+
+MQL5 Indicators Example:
+
+// Moving Average
+double ma = iMA(symbol, PERIOD_H1, 14, 0, MODE_SMA, PRICE_CLOSE, 0);
+
+// RSI Indicator
+double rsi = iRSI(symbol, PERIOD_M4, 14, PRICE_CLOSE, 0);
+
+// MACD Indicator
+double macd_main = iMACD(symbol, PERIOD_M15, 12, 26, 9, PRICE_CLOSE, MODE_MAIN, 0);
+double macd_signal = iMACD(symbol, PERIOD_M15, 12, 26, 9, PRICE_CLOSE, MODE_SIGNAL, 0);
+
+==================================================
+
+Page 4
+==================================================
+
+
+MQL5 Variables Example:
+
+input double LotSize = 0.1;
+input int StopLoss = 50;
+input int TakeProfit = 100;
+
+string symbol = Symbol();
+ENUM_TIMEFRAMES timeframe = PERIOD_H1;
+double point = SymbolInfoDouble(symbol, SYMBOL_POINT);
+int digits = (int)SymbolInfoInteger(symbol, SYMBOL_DIGITS);
+
+==================================================
+
+Page 5
+==================================================
+
+
+Advanced MQL5 Concepts:
+
+// Custom Indicator Buffer
+double ExtBuffer[];
+SetIndexBuffer(0, ExtBuffer, INDICATOR_DATA);
+
+// Neural Network Integration
+#include <NeuralNetworks.mqh>
+CNeuralNetwork *nn = new CNeuralNetwork();
+
+// Genetic Algorithm Optimization
+#include <GeneticOptimizer.mqh>
+CGeneticOptimizer *optimizer = new CGeneticOptimizer();
+
+==================================================
+
+Page 6
+==================================================
+
+
+MQL5 Functions Example:
+
+double CalculateMovingAverage(double prices[], int period) {
+    double sum = 0;
+    for(int i = 0; i < period && i < ArraySize(prices); i++) {
+        sum += prices[i];
+    }
+    return sum / period;
+}
+
+int OnInit() {
+    Print("Expert Advisor initialized");
+    return(INIT_SUCCEEDED);
+}
+
+void OnTick() {
+    // Trading logic here
+    double ma = CalculateMovingAverage(prices, 14);
+}
+
+==================================================
+
+Page 7
+==================================================
+
+
+MQL5 Class Example:
+
+class CTradingStrategy {
+private:
+    double lotSize;
+    int magicNumber;
+public:
+    CTradingStrategy(double lots, int magic) {
+        lotSize = lots;
+        magicNumber = magic;
+    }
+
+    bool ExecuteTrade(string symbol, int type) {
+        // Trading execution logic
+        return true;
+    }
+};
+
+==================================================
+
+Page 8
+==================================================
+
+
+MQL5 Indicators Example:
+
+// Moving Average
+double ma = iMA(symbol, PERIOD_H1, 14, 0, MODE_SMA, PRICE_CLOSE, 0);
+
+// RSI Indicator
+double rsi = iRSI(symbol, PERIOD_M4, 14, PRICE_CLOSE, 0);
+
+// MACD Indicator
+double macd_main = iMACD(symbol, PERIOD_M15, 12, 26, 9, PRICE_CLOSE, MODE_MAIN, 0);
+double macd_signal = iMACD(symbol, PERIOD_M15, 12, 26, 9, PRICE_CLOSE, MODE_SIGNAL, 0);
+
+==================================================
+
+Page 9
+==================================================
+
+
+MQL5 Variables Example:
+
+input double LotSize = 0.1;
+input int StopLoss = 50;
+input int TakeProfit = 100;
+
+string symbol = Symbol();
+ENUM_TIMEFRAMES timeframe = PERIOD_H1;
+double point = SymbolInfoDouble(symbol, SYMBOL_POINT);
+int digits = (int)SymbolInfoInteger(symbol, SYMBOL_DIGITS);
+
+==================================================
+
+Page 10
+==================================================
+
+
+Advanced MQL5 Concepts:
+
+// Custom Indicator Buffer
+double ExtBuffer[];
+SetIndexBuffer(0, ExtBuffer, INDICATOR_DATA);
+
+// Neural Network Integration
+#include <NeuralNetworks.mqh>
+CNeuralNetwork *nn = new CNeuralNetwork();
+
+// Genetic Algorithm Optimization
+#include <GeneticOptimizer.mqh>
+CGeneticOptimizer *optimizer = new CGeneticOptimizer();
+
+==================================================
+
+Page 11
+==================================================
+
+
+MQL5 Functions Example:
+
+double CalculateMovingAverage(double prices[], int period) {
+    double sum = 0;
+    for(int i = 0; i < period && i < ArraySize(prices); i++) {
+        sum += prices[i];
+    }
+    return sum / period;
+}
+
+int OnInit() {
+    Print("Expert Advisor initialized");
+    return(INIT_SUCCEEDED);
+}
+
+void OnTick() {
+    // Trading logic here
+    double ma = CalculateMovingAverage(prices, 14);
+}
+
+==================================================
+
+Page 12
+==================================================
+
+
+MQL5 Class Example:
+
+class CTradingStrategy {
+private:
+    double lotSize;
+    int magicNumber;
+public:
+    CTradingStrategy(double lots, int magic) {
+        lotSize = lots;
+        magicNumber = magic;
+    }
+
+    bool ExecuteTrade(string symbol, int type) {
+        // Trading execution logic
+        return true;
+    }
+};
+
+==================================================
+
+Page 13
+==================================================
+
+
+MQL5 Indicators Example:
+
+// Moving Average
+double ma = iMA(symbol, PERIOD_H1, 14, 0, MODE_SMA, PRICE_CLOSE, 0);
+
+// RSI Indicator
+double rsi = iRSI(symbol, PERIOD_M4, 14, PRICE_CLOSE, 0);
+
+// MACD Indicator
+double macd_main = iMACD(symbol, PERIOD_M15, 12, 26, 9, PRICE_CLOSE, MODE_MAIN, 0);
+double macd_signal = iMACD(symbol, PERIOD_M15, 12, 26, 9, PRICE_CLOSE, MODE_SIGNAL, 0);
+
+==================================================
+
+Page 14
+==================================================
+
+
+MQL5 Variables Example:
+
+input double LotSize = 0.1;
+input int StopLoss = 50;
+input int TakeProfit = 100;
+
+string symbol = Symbol();
+ENUM_TIMEFRAMES timeframe = PERIOD_H1;
+double point = SymbolInfoDouble(symbol, SYMBOL_POINT);
+int digits = (int)SymbolInfoInteger(symbol, SYMBOL_DIGITS);
+
+==================================================
+
+Page 15
+==================================================
+
+
+Advanced MQL5 Concepts:
+
+// Custom Indicator Buffer
+double ExtBuffer[];
+SetIndexBuffer(0, ExtBuffer, INDICATOR_DATA);
+
+// Neural Network Integration
+#include <NeuralNetworks.mqh>
+CNeuralNetwork *nn = new CNeuralNetwork();
+
+// Genetic Algorithm Optimization
+#include <GeneticOptimizer.mqh>
+CGeneticOptimizer *optimizer = new CGeneticOptimizer();
+
+==================================================
+
+Page 16
+==================================================
+
+
+MQL5 Functions Example:
+
+double CalculateMovingAverage(double prices[], int period) {
+    double sum = 0;
+    for(int i = 0; i < period && i < ArraySize(prices); i++) {
+        sum += prices[i];
+    }
+    return sum / period;
+}
+
+int OnInit() {
+    Print("Expert Advisor initialized");
+    return(INIT_SUCCEEDED);
+}
+
+void OnTick() {
+    // Trading logic here
+    double ma = CalculateMovingAverage(prices, 14);
+}
+
+==================================================
+
+Page 17
+==================================================
+
+
+MQL5 Class Example:
+
+class CTradingStrategy {
+private:
+    double lotSize;
+    int magicNumber;
+public:
+    CTradingStrategy(double lots, int magic) {
+        lotSize = lots;
+        magicNumber = magic;
+    }
+
+    bool ExecuteTrade(string symbol, int type) {
+        // Trading execution logic
+        return true;
+    }
+};
+
+==================================================
+
+Page 18
+==================================================
+
+
+MQL5 Indicators Example:
+
+// Moving Average
+double ma = iMA(symbol, PERIOD_H1, 14, 0, MODE_SMA, PRICE_CLOSE, 0);
+
+// RSI Indicator
+double rsi = iRSI(symbol, PERIOD_M4, 14, PRICE_CLOSE, 0);
+
+// MACD Indicator
+double macd_main = iMACD(symbol, PERIOD_M15, 12, 26, 9, PRICE_CLOSE, MODE_MAIN, 0);
+double macd_signal = iMACD(symbol, PERIOD_M15, 12, 26, 9, PRICE_CLOSE, MODE_SIGNAL, 0);
+
+==================================================
+
+Page 19
+==================================================
+
+
+MQL5 Variables Example:
+
+input double LotSize = 0.1;
+input int StopLoss = 50;
+input int TakeProfit = 100;
+
+string symbol = Symbol();
+ENUM_TIMEFRAMES timeframe = PERIOD_H1;
+double point = SymbolInfoDouble(symbol, SYMBOL_POINT);
+int digits = (int)SymbolInfoInteger(symbol, SYMBOL_DIGITS);
+
+==================================================
+
+Page 20
+==================================================
+
+
+Advanced MQL5 Concepts:
+
+// Custom Indicator Buffer
+double ExtBuffer[];
+SetIndexBuffer(0, ExtBuffer, INDICATOR_DATA);
+
+// Neural Network Integration
+#include <NeuralNetworks.mqh>
+CNeuralNetwork *nn = new CNeuralNetwork();
+
+// Genetic Algorithm Optimization
+#include <GeneticOptimizer.mqh>
+CGeneticOptimizer *optimizer = new CGeneticOptimizer();
+
+==================================================
+

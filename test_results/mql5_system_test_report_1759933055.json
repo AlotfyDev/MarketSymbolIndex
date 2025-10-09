@@ -1,0 +1,147 @@
+{
+  "timestamp": 1759933055,
+  "summary": {
+    "total_tests": 10,
+    "passed_tests": 8,
+    "failed_tests": 2,
+    "execution_time": 16.541380882263184,
+    "overall_score": 38.24912173175812,
+    "component_scores": {
+      "memory_efficiency": 66.9008984375,
+      "cpu_optimization": 60.596174001693726,
+      "storage_optimization": 0.0,
+      "rag_functionality": 0.0
+    }
+  },
+  "recommendations": [
+    "Consider optimizing memory usage - current usage may impact large PDF processing",
+    "CPU optimization could be improved - consider reducing parallel workers or batch sizes",
+    "Ensure D: drive is available for optimal storage performance",
+    "RAG functionality could be enhanced - verify all required libraries are installed",
+    "Fix 2 failing tests to ensure system reliability"
+  ],
+  "test_details": [
+    {
+      "test_name": "memory_monitor",
+      "success": true,
+      "execution_time": 0.15807318687438965,
+      "memory_peak_mb": 330.875,
+      "details": {
+        "initial_memory_mb": 330.875,
+        "final_memory_mb": 330.875,
+        "memory_increase_mb": 0.0
+      }
+    },
+    {
+      "test_name": "compressed_storage",
+      "success": true,
+      "execution_time": 0.016998767852783203,
+      "memory_peak_mb": 330.875,
+      "details": {
+        "storage_path": "C:\\Users\\Ahmed\\AppData\\Local\\Temp\\tmpvwrhkoex",
+        "file_size_mb": 0.00033855438232421875,
+        "compression_ratio": "calculated"
+      }
+    },
+    {
+      "test_name": "entity_extractor",
+      "success": true,
+      "execution_time": 0.0019998550415039062,
+      "memory_peak_mb": 330.8828125,
+      "details": {
+        "entities_found": 8,
+        "entity_types": [
+          "class",
+          "function",
+          "indicator"
+        ],
+        "entity_names": [
+          "CalculateMovingAverage",
+          "ExecuteTrade",
+          "CalculateMovingAverage",
+          "ExecuteTrade",
+          "CTradingStrategy"
+        ]
+      }
+    },
+    {
+      "test_name": "rag_processor",
+      "success": false,
+      "execution_time": 0.0,
+      "memory_peak_mb": 330.8828125,
+      "error": "ContentChunk.__init__() missing 1 required positional argument: 'entities'"
+    },
+    {
+      "test_name": "memory_efficient_processor",
+      "success": true,
+      "execution_time": 0.0029997825622558594,
+      "memory_peak_mb": 330.8828125,
+      "details": {
+        "memory_limit_mb": 512,
+        "actual_memory_mb": 330.88671875,
+        "entities_found": 13
+      }
+    },
+    {
+      "test_name": "parallel_processor",
+      "success": true,
+      "execution_time": 13.510702848434448,
+      "memory_peak_mb": 330.88671875,
+      "details": {
+        "workers_initialized": 2,
+        "cpu_cores": 6,
+        "system_cpu_percent": 30.7
+      }
+    },
+    {
+      "test_name": "cpu_optimization",
+      "success": true,
+      "execution_time": 2.0022027492523193,
+      "memory_peak_mb": 331.1484375,
+      "details": {
+        "physical_cores": 6,
+        "logical_cores": 6,
+        "current_cpu_percent": 62.6,
+        "per_cpu_usage": [
+          47.1,
+          51.6,
+          43.8,
+          46.9,
+          54.7,
+          60.9
+        ]
+      }
+    },
+    {
+      "test_name": "storage_optimization",
+      "success": false,
+      "execution_time": 0.027997732162475586,
+      "memory_peak_mb": 331.1484375,
+      "error": "float division by zero"
+    },
+    {
+      "test_name": "error_handling",
+      "success": true,
+      "execution_time": 0.0029997825622558594,
+      "memory_peak_mb": 331.1640625,
+      "details": {
+        "error_scenarios_tested": 3,
+        "graceful_degradation": true
+      }
+    },
+    {
+      "test_name": "performance_benchmarks",
+      "success": true,
+      "execution_time": 0.06555342674255371,
+      "memory_peak_mb": 331.1640625,
+      "details": {
+        "memory_test_size_mb": 100.0,
+        "memory_time_s": 0.02702784538269043,
+        "cpu_computation_result": 333328333350000,
+        "cpu_time_s": 0.011968851089477539,
+        "io_data_size_chars": 210000,
+        "io_time_s": 0.026556730270385742
+      }
+    }
+  ]
+}
